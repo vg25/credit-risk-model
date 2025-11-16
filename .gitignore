@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual envs
+venv/
+.env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# VS Code / OS
+.vscode/
+.DS_Store
+
+# Model artifacts
+*.pkl
+
+# Data files (Kaggle dataset)
+german_credit_data.csv
